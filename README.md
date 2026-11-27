@@ -2,8 +2,10 @@
 
 Agente conversacional de la Veterinaria Patitas Felices (Rancagua), construido con **LangGraph** y un LLM vía **OpenRouter** (EV2). La **EV3** le agrega **observabilidad**: trazas por mensaje, métricas de precisión, consistencia, errores, latencia y recursos, un juez LLM, un dashboard interactivo y capas de seguridad.
 
-**Integrantes (grupo 15):** María Calfileo, Stephanie Chamorro
-**Docente:** Juan Burgueño · **Asignatura:** Ingeniería de Soluciones con IA.
+**Integrantes:**  María Calfileo, Stephanie Chamorro
+
+**Docente:** Juan Burgueño 
+**Asignatura:** Ingeniería de Soluciones con IA.
 
 ![Arquitectura EV3](EV3/arquitectura_patitas_felices_ev3.png)
 ## Qué se agregó en la EV3
