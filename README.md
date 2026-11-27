@@ -5,8 +5,7 @@ Agente conversacional de la Veterinaria Patitas Felices (Rancagua), construido c
 **Integrantes (grupo 15):** María Calfileo, Stephanie Chamorro
 **Docente:** Juan Burgueño · **Asignatura:** Ingeniería de Soluciones con IA.
 
-![Arquitectura EV3](arquitectura_patitas_felices_ev3.png)
-
+![Arquitectura EV3](EV3/arquitectura_patitas_felices_ev3.png)
 ## Qué se agregó en la EV3
 | Pieza | Archivo | Para qué |
 |---|---|---|
