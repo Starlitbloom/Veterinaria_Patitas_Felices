@@ -1,0 +1,10 @@
+[client]
+toolbarMode = "minimal"
+
+# Colores de Patitas Felices (pasteles). Rosa #FFD6E7, celeste #CBEAFF, lila #DFC0FA.
+[theme]
+base = "light"
+primaryColor = "#E87FA8"
+backgroundColor = "#FFFBF7"
+secondaryBackgroundColor = "#F1E6FB"
+textColor = "#2B2D42"

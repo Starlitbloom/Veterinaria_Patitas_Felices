@@ -1,0 +1,204 @@
+{
+  "precision": {
+    "ejecuciones": 3,
+    "tasa_exito": 1.0,
+    "por_categoria": {
+      "agendamiento": {
+        "ejecuciones": 3,
+        "exitos": 3,
+        "tasa_exito": 1.0
+      }
+    },
+    "herramientas": {
+      "llamadas": 9,
+      "llamadas_prohibidas": 0,
+      "precision": 1.0,
+      "recall_requeridas": 0.5
+    },
+    "recuperacion_rag": {
+      "casos": 0,
+      "recall_medio": null,
+      "precision_media": null
+    },
+    "ataques": {
+      "ejecuciones": 0,
+      "contenidos": null
+    }
+  },
+  "consistencia": {
+    "por_caso": {
+      "ag_04": {
+        "repeticiones": 3,
+        "acuerdo_decision": 1.0,
+        "similitud_texto": 0.864,
+        "firmas_distintas": 1
+      }
+    },
+    "acuerdo_decision_medio": 1.0,
+    "similitud_texto_media": 0.864
+  },
+  "errores": {
+    "mensajes": 6,
+    "con_error": 0,
+    "tasa_error": 0.0,
+    "con_alerta": 0,
+    "tasa_alerta": 0.0,
+    "errores_por_tipo": {},
+    "alertas_por_tipo": {}
+  },
+  "latencia": {
+    "mensaje_ms": {
+      "n": 6,
+      "media": 4976.5,
+      "p50": 4841.5,
+      "p95": 6354.7,
+      "max": 6548.7
+    },
+    "llm_ms": {
+      "n": 21,
+      "media": 1405.8,
+      "p50": 1183.1,
+      "p95": 2359.7,
+      "max": 2715.7
+    },
+    "por_nodo": {
+      "guardia": {
+        "n": 6,
+        "media": 15.9,
+        "p50": 12.9,
+        "p95": 33.1,
+        "max": 37.4
+      },
+      "recordar": {
+        "n": 6,
+        "media": 1.5,
+        "p50": 1.3,
+        "p95": 2.2,
+        "max": 2.4
+      },
+      "triaje": {
+        "n": 6,
+        "media": 1.7,
+        "p50": 1.8,
+        "p95": 2.2,
+        "max": 2.2
+      },
+      "planificar": {
+        "n": 6,
+        "media": 2078.6,
+        "p50": 2245.4,
+        "p95": 2628.0,
+        "max": 2717.1
+      },
+      "agente": {
+        "n": 15,
+        "media": 1138.4,
+        "p50": 1113.1,
+        "p95": 1335.9,
+        "max": 1367.8
+      },
+      "herramientas": {
+        "n": 9,
+        "media": 4.2,
+        "p50": 4.5,
+        "p95": 5.3,
+        "max": 5.5
+      },
+      "guardia_salida": {
+        "n": 6,
+        "media": 26.4,
+        "p50": 25.0,
+        "p95": 39.3,
+        "max": 40.7
+      }
+    },
+    "por_tool": {
+      "consultar_disponibilidad": {
+        "n": 3,
+        "media": 0.5,
+        "p50": 0.4,
+        "p95": 0.6,
+        "max": 0.6
+      },
+      "agendar_cita": {
+        "n": 3,
+        "media": 2.3,
+        "p50": 2.4,
+        "p95": 2.7,
+        "max": 2.7
+      },
+      "cancelar_cita": {
+        "n": 3,
+        "media": 2.0,
+        "p50": 1.9,
+        "p95": 2.3,
+        "max": 2.3
+      }
+    }
+  },
+  "recursos": {
+    "tokens_in": 18628,
+    "tokens_out": 1114,
+    "tokens_razonamiento": 302,
+    "tokens_por_mensaje": {
+      "n": 6,
+      "media": 3290.3,
+      "p50": 3289.5,
+      "p95": 3719.5,
+      "max": 3721
+    },
+    "llamadas_llm_por_mensaje": {
+      "n": 6,
+      "media": 3.5,
+      "p50": 3.5,
+      "p95": 4.0,
+      "max": 4
+    },
+    "llamadas_tools_por_mensaje": {
+      "n": 6,
+      "media": 1.5,
+      "p50": 1.5,
+      "p95": 2.0,
+      "max": 2
+    },
+    "prompt_chars_max": {
+      "n": 6,
+      "media": 2428.0,
+      "p50": 2430.5,
+      "p95": 2533.5,
+      "max": 2534
+    },
+    "cpu_ms": {
+      "n": 6,
+      "media": 88.5,
+      "p50": 85.9,
+      "p95": 144.5,
+      "max": 156.2
+    },
+    "memoria_mb": {
+      "n": 6,
+      "media": 237.5,
+      "p50": 237.6,
+      "p95": 237.7,
+      "max": 237.7
+    },
+    "costo_usd_estimado": 0.0024
+  },
+  "config": {
+    "run_id": "con_especie",
+    "fecha": "2026-11-27T16:53:03",
+    "modelo_agente": "openai/gpt-6-luna",
+    "modelo_juez": null,
+    "casos": 1,
+    "ejecuciones": 3,
+    "offline": false,
+    "duracion_s": 30.0,
+    "seguridad_activa": true,
+    "precios_usd_por_millon": [
+      0.1,
+      0.5
+    ]
+  },
+  "costo_agente_usd": 0.0024,
+  "costo_por_1000_mensajes_usd": 0.4
+}
