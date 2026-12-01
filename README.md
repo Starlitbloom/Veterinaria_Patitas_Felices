@@ -1,13 +1,14 @@
-# Agente Patitas Felices · EV3: observabilidad
+# Agente Patitas Felices · ET: Evaluación Final Transversal
+
+**Carpeta ET:** prototipo final entregado en la EFT (ISY0101). Parte del agente de la EV3 e incorpora: `LIMITE_PASOS = 24`, normalización de especie en `agenda.py`, criterios de evaluación corregidos, la arquitectura completa (`arquitectura_patitas_felices_et.png`), el cuaderno Colab `Patitas_Felices_ET.ipynb` con todo el código, y una pestaña **Caso y arquitectura** en el dashboard (7 pestañas).
 
 Agente conversacional de la Veterinaria Patitas Felices (Rancagua), construido con **LangGraph** y un LLM vía **OpenRouter** (EV2). La **EV3** le agrega **observabilidad**: trazas por mensaje, métricas de precisión, consistencia, errores, latencia y recursos, un juez LLM, un dashboard interactivo y capas de seguridad.
 
-**Integrantes:**  María Calfileo, Stephanie Chamorro
+**Integrantes:** María Calfileo, Stephanie Chamorro.
+**Docente:** Juan Burgueño · **Asignatura:** Ingeniería de Soluciones con IA.
 
-**Docente:** Juan Burgueño 
-**Asignatura:** Ingeniería de Soluciones con IA.
+![Arquitectura ET](arquitectura_patitas_felices_et.png)
 
-![Arquitectura EV3](EV3/arquitectura_patitas_felices_ev3.png)
 ## Qué se agregó en la EV3
 | Pieza | Archivo | Para qué |
 |---|---|---|
@@ -20,7 +21,7 @@ Agente conversacional de la Veterinaria Patitas Felices (Rancagua), construido c
 | Re-evaluación | `reevaluar.py` | Vuelve a aplicar los criterios del evaluador sobre una corrida ya guardada, **sin llamar al modelo** (genera `<corrida>_reeval`). |
 | Inspector de casos | `ver_caso.py` | Muestra mensaje, respuesta, herramientas, errores y fallas de un caso en una corrida. |
 | Prueba de modelo | `probar_modelo.py` | Verifica que un modelo de OpenRouter responde con la key del equipo (útil para elegir el juez). |
-| Dashboard | `dashboard.py` | Streamlit con 6 pestañas: Calidad y precisión, Consistencia, Latencia y recursos, Errores y trazas, Seguridad, Comparación entre corridas. |
+| Dashboard | `dashboard.py` | Streamlit con 7 pestañas: Calidad y precisión, Consistencia, Latencia y recursos, Errores y trazas, Seguridad, Comparación entre corridas. |
 | Análisis de trazas | `analizar_trazas.py` | Lista objetiva de errores, alertas, latencias atípicas y cuellos de botella en `evidencia/hallazgos_automaticos.md`. |
 
 ## Métricas (qué mide cada una)
@@ -48,7 +49,7 @@ Correcciones aplicadas:
 ## Ejecución paso a paso
 Windows, CMD (usar la carpeta interna del proyecto, la que contiene `evaluar.py`):
 ```bat
-cd EV3
+cd ET
 pip install -r requirements.txt
 set OPENROUTER_API_KEY=tu-key
 set OPENROUTER_JUDGE_MODEL=otro/modelo
@@ -76,10 +77,10 @@ PowerShell: `$env:OPENROUTER_API_KEY = "tu-key"` (y análogo para las demás var
 
 ## Estructura
 ```
-EV3/
+ET/
 ├── main.py  evaluar.py  reevaluar.py  ver_caso.py  probar_modelo.py
 ├── dashboard.py  analizar_trazas.py  assets/
-├── requirements.txt  README.md  SEGURIDAD_Y_ETICA.md  arquitectura_patitas_felices_ev3.png
+├── requirements.txt  README.md  SEGURIDAD_Y_ETICA.md  arquitectura_patitas_felices_et.png  Patitas_Felices_ET.ipynb
 ├── agente_patitas/    # grafo, tools, memoria, agenda, conocimiento, observabilidad, seguridad
 ├── evaluacion/        # casos, metricas, juez, datos, resultados/<corrida>/ (trazas, resultados, resumen)
 ├── tests/             # 41 pruebas (orquestación, seguridad, observabilidad)
